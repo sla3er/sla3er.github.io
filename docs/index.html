@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="./theme.js"></script>
+	<script src="./index_search.js" defer></script>
+	<link rel="stylesheet" href="./style.css">
+	<title>obli</title>
+</head>
+<body>
+	<div class="full-container">
+		<div class="theme-switch-wrapper">
+			<input type="checkbox" id="theme-toggle">
+			<label for="theme-toggle" class="theme-toggle-button"></label>
+		</div>
+		<article class="article">
+			<header class="header">
+				<h1 class="title">断章録</h1>
+				<p><a href="./rss.xml">obli</a></p>
+				<button id="search-open-btn">⦧O'0</button>
+			</header>
+			<nav class="tab-nav">
+				<a href="./index.html" class="tab-link active">pages</a>
+				<a href="./essays.html" class="tab-link">essays</a>
+			</nav>
+			<div class="indent">
+				<nav>
+					<ul class="toc-list">
+						<li class="toc-item">
+							<a href="./html/2026/12/12-今日も一日が終わり.html" class="toc-link">
+								<span class="toc-emoji">12.12</span>
+								<div class="toc-text">
+									<span class="toc-title">今日も一日が終わり</span>
+									<span class="toc-abstract">映画でも見て帰ろうか。</span>
+								</div>
+							</a>
+						</li>
+						<li class="toc-item">
+							<a href="./html/2026/12/11-建物の中が場所として.html" class="toc-link">
+								<span class="toc-emoji">12.11</span>
+								<div class="toc-text">
+									<span class="toc-title">建物の中が場所として</span>
+									<span class="toc-abstract">決ったやり方以外無いの？</span>
+								</div>
+							</a>
+						</li>
+						<li class="toc-item">
+							<a href="./html/2026/12/10-促す物音に、仕切られて.html" class="toc-link">
+								<span class="toc-emoji">12.10</span>
+								<div class="toc-text">
+									<span class="toc-title">促す物音に、仕切られて</span>
+									<span class="toc-abstract">長い流れの永さ。</span>
+								</div>
+							</a>
+						</li>
+						<li class="toc-item">
+							<a href="./html/2026/12/09-いざという時の無力さ.html" class="toc-link">
+								<span class="toc-emoji">12.09</span>
+								<div class="toc-text">
+									<span class="toc-title">いざという時の無力さ</span>
+									<span class="toc-abstract">ありがたい言葉、傷つく言葉、中味はトーンとリズム。</span>
+								</div>
+							</a>
+						</li>
+						<li class="toc-item">
+							<a href="./html/2026/12/08-見慣れた物事による違和感.html" class="toc-link">
+								<span class="toc-emoji">12.08</span>
+								<div class="toc-text">
+									<span class="toc-title">見慣れた物事による違和感</span>
+									<span class="toc-abstract">後になって気付く。</span>
+								</div>
+							</a>
+						</li>
+						<li class="toc-item">
+							<a href="./html/2026/12/07-こうあらねばという区画によって.html" class="toc-link">
+								<span class="toc-emoji">12.07</span>
+								<div class="toc-text">
+									<span class="toc-title">こうあらねばという区画によって</span>
+									<span class="toc-abstract">聞こえてきたのだろうか。</span>
+								</div>
+							</a>
+						</li>
+						<li class="toc-item">
+							<a href="./html/2026/12/06-疲れたの？.html" class="toc-link">
+								<span class="toc-emoji">12.06</span>
+								<div class="toc-text">
+									<span class="toc-title">疲れたの？</span>
+									<span class="toc-abstract">お腹の合図は後ればせかもしれない。</span>
+								</div>
+							</a>
+						</li>
+					</ul>
+				</nav>
+			</div>
+			<div class="symbol">
+				<a href="./archive.html">⨾༊·˚</a>
+			</div>
+			<footer class="footer-phrase">
+				<p>Peace, Love, Unity and Having Fun. / Keep it Real.</p>
+			</footer>
+		</article>
+	</div>
+	<div id="search-modal" class="search-overlay">
+		<div class="search-window">
+			<span id="search-close-btn" class="close-button">&times;</span>
+			<h3>サイト内検索</h3>
+			<input type="text" id="modal-search-input" placeholder="キーワードを入力してください...">
+			<div id="modal-search-results"></div>
+		</div>
+	</div>
+</body>
+</html>

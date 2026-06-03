@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+	<title>断章録 - essays</title>
+	<link>https://sla3er.github.io/pdf/essays/</link>
+	<description>essays</description>
+	<language>ja</language>
+	<lastBuildDate>Wed, 09 Dec 2026 18:37:39 +0900</lastBuildDate>
+	<atom:link href="https://sla3er.github.io/rss-essays.xml" rel="self" type="application/rss+xml" />
+
+	<item>
+		<title>つながりに満ちかけて</title>
+		<link>https://sla3er.github.io/pdf/essays/2026/12/06%20-%20%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8A%E3%81%AB%E6%BA%80%E3%81%A1%E3%81%8B%E3%81%91%E3%81%A6.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/essays/2026/12/06%20-%20%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8A%E3%81%AB%E6%BA%80%E3%81%A1%E3%81%8B%E3%81%91%E3%81%A6.pdf</guid>
+		<pubDate>Wed, 09 Dec 2026 18:37:39 +0900</pubDate>
+		<description><![CDATA[つながりに満ちかけて]]></description>
+	</item>
+
+	<item>
+		<title>明るい内に光を</title>
+		<link>https://sla3er.github.io/pdf/essays/2026/12/05%20-%20%E6%98%8E%E3%82%8B%E3%81%84%E5%86%85%E3%81%AB%E5%85%89%E3%82%92.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/essays/2026/12/05%20-%20%E6%98%8E%E3%82%8B%E3%81%84%E5%86%85%E3%81%AB%E5%85%89%E3%82%92.pdf</guid>
+		<pubDate>Wed, 09 Dec 2026 18:37:30 +0900</pubDate>
+		<description><![CDATA[明るい内に光を]]></description>
+	</item>
+
+	<item>
+		<title>貝を手にして</title>
+		<link>https://sla3er.github.io/pdf/essays/2026/12/04%20-%20%E8%B2%9D%E3%82%92%E6%89%8B%E3%81%AB%E3%81%97%E3%81%A6.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/essays/2026/12/04%20-%20%E8%B2%9D%E3%82%92%E6%89%8B%E3%81%AB%E3%81%97%E3%81%A6.pdf</guid>
+		<pubDate>Tue, 08 Dec 2026 15:20:18 +0900</pubDate>
+		<description><![CDATA[貝を手にして]]></description>
+	</item>
+
+	<item>
+		<title>手を翳せば</title>
+		<link>https://sla3er.github.io/pdf/essays/2026/12/03%20-%20%E6%89%8B%E3%82%92%E7%BF%B3%E3%81%9B%E3%81%B0.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/essays/2026/12/03%20-%20%E6%89%8B%E3%82%92%E7%BF%B3%E3%81%9B%E3%81%B0.pdf</guid>
+		<pubDate>Mon, 07 Dec 2026 14:57:38 +0900</pubDate>
+		<description><![CDATA[手を翳せば]]></description>
+	</item>
+
+	<item>
+		<title>魚を捕えて</title>
+		<link>https://sla3er.github.io/pdf/essays/2026/12/02%20-%20%E9%AD%9A%E3%82%92%E6%8D%95%E3%81%88%E3%81%A6.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/essays/2026/12/02%20-%20%E9%AD%9A%E3%82%92%E6%8D%95%E3%81%88%E3%81%A6.pdf</guid>
+		<pubDate>Sun, 06 Dec 2026 17:21:33 +0900</pubDate>
+		<description><![CDATA[魚を捕えて]]></description>
+	</item>
+
+	<item>
+		<title>社会的受け皿の考察</title>
+		<link>https://sla3er.github.io/pdf/essays/2026/12/01%20-%20%E7%A4%BE%E4%BC%9A%E7%9A%84%E5%8F%97%E3%81%91%E7%9A%BF%E3%81%AE%E8%80%83%E5%AF%9F.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/essays/2026/12/01%20-%20%E7%A4%BE%E4%BC%9A%E7%9A%84%E5%8F%97%E3%81%91%E7%9A%BF%E3%81%AE%E8%80%83%E5%AF%9F.pdf</guid>
+		<pubDate>Sun, 06 Dec 2026 17:21:03 +0900</pubDate>
+		<description><![CDATA[社会的受け皿の考察]]></description>
+	</item>
+
+</channel>
+</rss>
