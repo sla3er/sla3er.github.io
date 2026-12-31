@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+	<title>断章録 - books</title>
+	<link>https://sla3er.github.io/pdf/</link>
+	<description>books</description>
+	<language>ja</language>
+	<lastBuildDate>Sat, 02 Jan 2027 09:14:52 +0900</lastBuildDate>
+	<atom:link href="https://sla3er.github.io/rss-books.xml" rel="self" type="application/rss+xml" />
+
+	<item>
+		<title>2026_essays</title>
+		<link>https://sla3er.github.io/pdf/essays/books/2026/2026_essays.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/essays/books/2026/2026_essays.pdf</guid>
+		<pubDate>Sat, 02 Jan 2027 09:14:52 +0900</pubDate>
+		<description><![CDATA[2026_essays]]></description>
+	</item>
+
+	<item>
+		<title>2026_cahier</title>
+		<link>https://sla3er.github.io/pdf/books/2026/2026_cahier.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/books/2026/2026_cahier.pdf</guid>
+		<pubDate>Sat, 02 Jan 2027 06:55:17 +0900</pubDate>
+		<description><![CDATA[2026_cahier]]></description>
+	</item>
+
+	<item>
+		<title>2026_cahier_h2</title>
+		<link>https://sla3er.github.io/pdf/books/2026/2026_cahier_h2.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/books/2026/2026_cahier_h2.pdf</guid>
+		<pubDate>Wed, 30 Dec 2026 05:21:41 +0900</pubDate>
+		<description><![CDATA[2026_cahier_h2]]></description>
+	</item>
+
+	<item>
+		<title>2026_cahier_h1</title>
+		<link>https://sla3er.github.io/pdf/books/2026/2026_cahier_h1.pdf</link>
+		<guid isPermaLink="true">https://sla3er.github.io/pdf/books/2026/2026_cahier_h1.pdf</guid>
+		<pubDate>Sat, 02 Jan 2027 06:54:07 +0900</pubDate>
+		<description><![CDATA[2026_cahier_h1]]></description>
+	</item>
+
+</channel>
+</rss>
